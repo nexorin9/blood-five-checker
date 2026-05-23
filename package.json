@@ -1,0 +1,28 @@
+{
+  "name": "blood-five-checker",
+  "version": "1.0.0",
+  "description": "输血五核验自动化系统 - CLI报告工具",
+  "main": "bin/cli.js",
+  "bin": {
+    "blood-report": "bin/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint tsrc/**/*.ts"
+  },
+  "keywords": ["blood", "transfusion", "verification", "cli"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "figlet": "^1.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3",
+    "jest": "^29.7.0",
+    "@types/jest": "^29.5.11"
+  }
+}
